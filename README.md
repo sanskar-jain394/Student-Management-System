@@ -54,4 +54,3 @@ Sanskar Jain
 
 # Student-Management-System
 Student Management &amp; Analytics System developed using Python with CRUD operations, search functionality, analytics dashboard, and CSV export support.
->>>>>>> 3aa5a5bcd3fb522c6026db307c0b39fae1053f7f
