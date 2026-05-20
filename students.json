@@ -1,0 +1,52 @@
+[
+    {
+        "id": "101",
+        "name": "sanskar jain",
+        "age": 21,
+        "course": "B.tech",
+        "marks1": 78.0,
+        "marks2": 85.0,
+        "marks3": 83.0,
+        "email": "sanskarj@gmail.com"
+    },
+    {
+        "id": "102",
+        "name": "astha jain",
+        "age": 20,
+        "course": "Btech",
+        "marks1": 67.0,
+        "marks2": 74.0,
+        "marks3": 80.0,
+        "email": "astha@gmail.com"
+    },
+    {
+        "id": "103",
+        "name": "Priya Verma",
+        "age": 20,
+        "course": "BCA",
+        "marks1": 88.0,
+        "marks2": 91.0,
+        "marks3": 95.0,
+        "email": "priya@gmail.com"
+    },
+    {
+        "id": "104",
+        "name": "Aman Gupta",
+        "age": 23,
+        "course": "BCom",
+        "marks1": 56.0,
+        "marks2": 61.0,
+        "marks3": 70.0,
+        "email": "aman@gmail.com"
+    },
+    {
+        "id": "105",
+        "name": "Neha Singh",
+        "age": 21,
+        "course": "MBA",
+        "marks1": 92.0,
+        "marks2": 89.0,
+        "marks3": 94.0,
+        "email": "neha@gmail.com"
+    }
+]
